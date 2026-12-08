@@ -1,0 +1,97 @@
+/* =====================================================
+   Le carnet de recettes — feuille de style
+   Les numéros des TODO correspondent aux étapes du README.
+   ===================================================== */
+
+/* TODO 1 : déclarez ici les couleurs et les polices de la charte graphique (variables) */
+:root {
+  --vert:#8e24aa
+  var(--creme)
+  var(--texte)
+  var(--police-texte)
+ line-height: 1.6;
+--terre: #6d4c41;
+--soleil:red; 
+ --police-titres: "Courier New", monospace;
+
+
+
+  
+
+}
+
+/* TODO 2 : fond, couleur du texte, police du texte et interligne de toute la page */
+body {
+  background-color: rgb(242, 241, 241); 
+  color: rgb(10, 10, 10);
+  font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  line-height: 1.75rem;
+
+}
+
+/* TODO 3 : police et couleur des grands titres (h1 et h2) */
+h1,h2{
+color: green;
+
+
+}
+
+/* TODO 4 : tailles des titres en rem (h1, h2, h3) */
+
+h1{
+  font-size: 2.5rem;
+}
+h2{
+  font-size: 2.5rem;
+}
+h3{
+  font: size 1rem; ;
+}
+/* TODO 5 : les intertitres h3 (Ingrédients, Préparation) : majuscules, espacés, couleur d'accent */
+h3{
+  text-transform: uppercase;
+  letter-spacing: 0.1em; 
+  color: var(--terre); 
+}
+
+/* TODO 6 : la ligne d'informations .infos */
+.infos{
+  color: var(--terre);
+  font-size: 0.9rem; 
+  font-style: italic;
+}
+.figcation{
+  color: var(--terre);
+  font-size: 0.9rem; 
+  font-style: italic;
+}
+
+/* TODO 7 : l'encadré .astuce */
+.astuce{
+color: var(--soleil);
+background-color: rgb(246 168 37/0.2 );
+border-left:4px solid var(--soleil);
+padding: 0.75rem 1rem;
+}
+
+/* TODO 8 : les liens */
+
+a{
+  text-decoration-color: var(--soleil);
+}
+/* TODO 9 : la longueur des lignes du contenu principal */
+header,main,footer{
+  max-width: 70ch;
+  margin: 0 auto;
+}
+
+
+/* ----- Déjà fait : les images (on verra pourquoi à l'exercice 04) ----- */
+figure {
+  margin: 1rem 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}

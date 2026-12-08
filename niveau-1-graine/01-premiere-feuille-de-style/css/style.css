@@ -1,0 +1,36 @@
+/*Le  fichier css d'accueil*/
+/* Le corps de notre site*/
+body{
+    background-color: #fffaf0;
+    color: #1f2a1f;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+/* L'enetet de notre site*/
+header{
+    text-align: center;
+}
+/* Les différents titre de notre site*/
+h1{
+    color: #2e7d32;
+    font-size: 3.5em;
+}
+h2{
+    color: #6d4c41;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+/* le lien vers le fichier reccete.html */
+a{
+    color: #1b5e20;
+    font-weight: bold;
+}
+/* Le pied de page de notre site */
+footer{
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+li{
+    line-height: 1.6;
+}
+
+
